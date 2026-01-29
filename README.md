@@ -80,3 +80,4 @@ A full-stack platform for startup founders to discover and claim exclusive SaaS 
 
 -   Implement real Email Service (SendGrid/Resend) for OTP verification.
 -   Add "Admin" role to manage deals via UI (Partially implemented: Add Deal page exists).
+"# startup-benefits-platform" 
